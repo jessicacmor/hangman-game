@@ -1,0 +1,2 @@
+# App dependencies
+rich==15.0.0
